@@ -1,0 +1,4 @@
+"*.pyc" 
+"__pycache__/" 
+"my_llm_node.txt" 
+"story.py" 
